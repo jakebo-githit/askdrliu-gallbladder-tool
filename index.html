@@ -16,6 +16,20 @@
       </header>
 
       <main>
+        <aside id="urgentNotice" class="urgent-notice" role="alert">
+          <h2>就医提示 / 急诊警示</h2>
+          <p>
+            如出现以下情况，请立即就医；情况严重时请立即联系当地急救服务，不要等待填写本表或查看摘要。本提示仅用于就诊准备，不构成诊断或治疗建议。
+          </p>
+          <ul>
+            <li>严重、持续或加重的腹痛</li>
+            <li>发热（包括低热）或寒战</li>
+            <li>黄疸（皮肤或眼白发黄）</li>
+            <li>尿色加深或大便颜色变浅</li>
+            <li>持续呕吐</li>
+          </ul>
+        </aside>
+
         <form id="assessmentForm">
           <section class="form-section">
             <h2>A. 症状表现 (4项)</h2>
@@ -31,7 +45,7 @@
             </div>
 
             <div class="form-group">
-              <label for="fever">2) 发热（≥38°C）或寒战：</label>
+              <label for="fever">2) 发热（包括低热）或寒战：</label>
               <select id="fever" required>
                 <option value="">请选择</option>
                 <option value="no">否</option>
@@ -229,7 +243,7 @@
         <p>
           本工具只帮助整理填写的信息，不进行风险分级或手术适合性判断，<strong>不能替代专业医生的临床诊断与决策</strong>。
           摘要仅复述您选择的信息，不提供诊断、治疗建议，也不要求您自行增加检查。任何治疗方案的选择，必须由具备资质的外科医生或肝胆专科医师根据完整检查与面诊后决定。
-          如有症状加重、持续腹痛、发热、黄疸等情况，请立即就医。使用本工具不构成医患关系，不承担任何医疗责任。
+          如有严重或加重的腹痛、发热（包括低热）或寒战、黄疸、尿色加深或大便颜色变浅、持续呕吐等情况，请立即就医。使用本工具不构成医患关系，不承担任何医疗责任。
         </p>
       </footer>
     </div>
